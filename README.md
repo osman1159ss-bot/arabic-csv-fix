@@ -46,3 +46,7 @@ Public reports of this problem:
 ```sh
 npm test
 ```
+
+## License
+
+[MIT](LICENSE)

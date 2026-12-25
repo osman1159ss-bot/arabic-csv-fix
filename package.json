@@ -2,6 +2,7 @@
   "name": "arabic-csv-fix",
   "version": "1.0.0",
   "description": "Repair garbled Arabic in CSV files and save them for Excel",
+  "license": "MIT",
   "main": "encoding.js",
   "bin": {
     "arabic-csv-fix": "encoding.js"
