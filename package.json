@@ -1,0 +1,19 @@
+{
+  "name": "arabic-csv-fix",
+  "version": "1.0.0",
+  "description": "Repair garbled Arabic in CSV files and save them for Excel",
+  "main": "encoding.js",
+  "bin": {
+    "arabic-csv-fix": "encoding.js"
+  },
+  "files": [
+    "encoding.js"
+  ],
+  "scripts": {
+    "test": "node --test encoding.test.js"
+  },
+  "homepage": "https://osman1159ss-bot.github.io/csv/",
+  "engines": {
+    "node": ">=18"
+  }
+}
